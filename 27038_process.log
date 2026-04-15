@@ -1,0 +1,4 @@
+[2026-04-15 04:55:03] [START] 开始处理项目
+[2026-04-15 04:55:07] [SUCCESS] 识别项目类型为nodejs
+[2026-04-15 04:55:45] [SUCCESS] 修改package.json完成，包名：@iflow-mcp/human-pages-ai-humanpages
+[2026-04-15 04:56:10] [SUCCESS] 本地测试通过，检测到40个工具
